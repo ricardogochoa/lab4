@@ -37,11 +37,11 @@ def lerp_pose(p0: dict[str, float], p1: dict[str, float], s: float) -> dict[str,
 def build_default_pid(joint_names=DEFAULT_JOINTS) -> JointPID:
     # Start with zeros so students explicitly tune.
     gains = {
-        "shoulder_pan":  PIDGains(kp=55.0, ki=0.9, kd=2.0, i_limit=2.0, tau_limit=8.0),
-        "shoulder_lift": PIDGains(kp=30.0, ki=0.7, kd=1.0, i_limit=2.0, tau_limit=18.0),
-        "elbow_flex":    PIDGains(kp=25.0, ki=0.5, kd=0.5, i_limit=2.0, tau_limit=15.0),
-        "wrist_flex":    PIDGains(kp=15.0, ki=0.3, kd=0.5, i_limit=2.0, tau_limit=6.0),
-        "wrist_roll":    PIDGains(kp=10.0, ki=0.1, kd=0.8, i_limit=2.0, tau_limit=3.0),
+        "shoulder_pan":  PIDGains(kp=38.5, ki=0.27, kd=1.0, i_limit=2.0, tau_limit=8.0),
+        "shoulder_lift": PIDGains(kp=21.0, ki=0.21, kd=0.5, i_limit=2.0, tau_limit=18.0),
+        "elbow_flex":    PIDGains(kp=17.5, ki=0.15, kd=0.25, i_limit=2.0, tau_limit=15.0),
+        "wrist_flex":    PIDGains(kp=10.5, ki=0.09, kd=0.25, i_limit=2.0, tau_limit=6.0),
+        "wrist_roll":    PIDGains(kp=7.0, ki=0.03, kd=0.4, i_limit=2.0, tau_limit=3.0),
     }
     for jn in joint_names:
         if jn not in gains:
